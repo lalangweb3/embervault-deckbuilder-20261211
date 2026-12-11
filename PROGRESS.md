@@ -10,4 +10,8 @@
       layout combat diperbaiki (pile/hand/intent) lalu re-shot.
 - [x] main.ts 2 run byte-identik (diff bersih). Playtest headless TEST-PASS
       (map→combat→main 3 kartu→end turn), 0 console error.
-- [ ] kit check setelah commit; repo GitHub publik + About/topics + hash.
+- [x] kit check: pass competition_open/snapshot/license_osi/entrypoint;
+      FAIL hanya transcripts_present (bundle = koordinator), sisanya skip/at-submission.
+- [x] Repo publik https://github.com/lalangweb3/embervault-deckbuilder-20261211
+      (dibuat 2026-12-11T16:06:34Z, setelah buka), About+homepage bounty,
+      topics makefun,ai-agents,bounties,games. Siap bundle+submit koordinator.
